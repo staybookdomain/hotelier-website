@@ -12,8 +12,8 @@ export const hotelConfigs: HotelGroup[] = [
     checkOutTime: "11:30 AM",
     primaryColor: "#8B1A1A",
     accentColor: "#C9A84C",
-    phone: "+91-141-4000100",
-    email: "support@dhauladharhills.com",
+    phone: "+91-7651054000",
+    email: "dhauladharhillsresort@gmail.com",
     address: "Kangra, Dharamshala",
     isSingleProperty: true,
     galleryImages: [
@@ -86,8 +86,8 @@ export const hotelConfigs: HotelGroup[] = [
     checkOutTime: "11:30 AM",
     primaryColor: "#1B6CA8",
     accentColor: "#F4A261",
-    phone: "+91-832-4000200",
-    email: "support@revenuemax.in",
+    phone: "+91-7733998177",
+    email: "revenuemaxjaipur@outlook.com",
     address: "",
     isSingleProperty: false,
     galleryImages: [
@@ -228,6 +228,35 @@ export const hotelConfigs: HotelGroup[] = [
       "https://images.staybook.in/hotels/pushkar/hotel-the-green-genius-resort-pushkar/super-deluxe-room-with-pool-view/07.webp",
     ],
     hotels: [
+      {
+        slug: "hotel-la-casa-near-durgapura-railway-station-jaipur",
+        name: "Hotel La Casa - Near Durgapura Railway Station",
+        location: "Jaipur, Rajasthan",
+        heroImage:
+          "https://images.staybook.in/hotels/hotel-la-casa-near-durgapura-railway-station-jaipur/0132408.webp",
+        amenities: [
+          "Pet Allowed",
+          "Wake-up Service",
+          "Daily Newspaper",
+          "In-Room Safe",
+          "24hr Room Service",
+          "Air Conditioning",
+          "CCTV Footage",
+          "Tea/Coffee Maker",
+          "Cleaning Service",
+          "Smoke Detector",
+          "Toilet Paper",
+          "Airport Shuttle Service",
+          "ATM Neaby",
+          "Laundry Service",
+          "Ironing Service",
+          "Toothbrush",
+          "Breakfast",
+          "Trash Bin",
+        ],
+        bookingEngineUrl:
+          "https://staybook.in/hotels/hotel-la-casa-near-durgapura-railway-station-jaipur/rooms",
+      },
       {
         slug: "hotel-bravia-eco-hotel-vaishali-nagar-ajmer",
         name: "Bravia Eco Hotel, Vaishali Nagar",

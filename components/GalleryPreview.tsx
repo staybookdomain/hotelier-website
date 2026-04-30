@@ -29,14 +29,14 @@ export default function GalleryPreview({
             {preview.map((src, index) => (
               <div
                 key={`${src}-${index}`}
-                className="group relative overflow-hidden rounded-xl"
+                className="group relative aspect-square overflow-hidden rounded-xl"
               >
                 <Image
                   src={src}
                   alt={`Gallery ${index + 1}`}
-                  width={600}
-                  height={600}
-                  className="aspect-square w-full object-cover transition duration-500 group-hover:scale-105"
+                  fill
+                  className="object-cover transition duration-500 group-hover:scale-105"
+                  sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
                 />
                 <div className="absolute inset-0 bg-black/0 transition group-hover:bg-black/30" />
               </div>

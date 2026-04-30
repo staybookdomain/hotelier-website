@@ -39,7 +39,7 @@ export default function Footer({
               alt={groupName}
               width={120}
               height={48}
-              className="h-12 w-auto object-contain"
+              className="object-contain"
             />
             <h3 className="font-playfair text-2xl font-semibold text-white">
               {groupName}

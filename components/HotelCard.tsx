@@ -12,13 +12,13 @@ export default function HotelCard({
 }) {
   return (
     <article className="overflow-hidden rounded-2xl bg-white shadow-md transition duration-300 hover:-translate-y-1 hover:shadow-lg">
-      <div className="overflow-hidden">
+      <div className="relative h-60 overflow-hidden">
         <Image
           src={hotel.heroImage}
           alt={hotel.name}
-          width={600}
-          height={240}
-          className="w-full object-cover h-60 transition duration-500 hover:scale-105"
+          fill
+          className="object-cover transition duration-500 hover:scale-105"
+          sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
         />
       </div>
       <div className="p-5">
